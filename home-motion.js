@@ -15,10 +15,10 @@
       <h2>Boarding starts with a meet and greet</h2>
       <p>New boarding guests begin with an in-home meet and greet. Pickup and delivery are included throughout Greater Granbury at no additional cost.</p>
       <dl aria-label="Boarding rates">
-        <div><dt>Overnight boarding</dt><dd>$60</dd></div>
-        <div><dt>Unaltered dog</dt><dd>$70</dd></div>
-        <div><dt>Holiday periods</dt><dd>$65</dd></div>
-        <div><dt>Unaltered dog</dt><dd>$75</dd></div>
+        <div><dt>Overnight boarding</dt><dd>$50</dd></div>
+        <div><dt>Unaltered dog</dt><dd>$60</dd></div>
+        <div><dt>Holiday periods</dt><dd>$55</dd></div>
+        <div><dt>Unaltered dog</dt><dd>$65</dd></div>
       </dl>
       <p class="rate-note">All boarding rates are per night with a 3-night minimum.</p>
       <a class="phone-button gold" href="tel:8179435456">Call or text 817.943.5456</a>
