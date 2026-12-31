@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://817dogs.com/sitemap.xml
